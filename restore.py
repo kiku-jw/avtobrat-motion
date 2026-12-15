@@ -59,7 +59,11 @@ def install(name, local, verify_only):
             if not matches(asset, spec):
                 raise SystemExit(f'Unverified download: {asset}')
             with (zipfile.ZipFile(asset) if 'members' in spec else asset.open('rb')) as source:
-                if 'members' in spec and sorted(source.namelist()) != sorted(items):
+                # A standalone Blender ZIP opens with its project folder at the
+                # top level. Only a source checkout places it under montage/.
+                prefix = spec.get('install_dir', '.')
+                member = {rel: Path(rel).relative_to(prefix).as_posix() for rel in items}
+                if 'members' in spec and sorted(source.namelist()) != sorted(member.values()):
                     raise SystemExit(f'Unexpected member in {name}')
                 for rel in pending:
                     path = destination(rel)
@@ -67,7 +71,7 @@ def install(name, local, verify_only):
                     scratch = folder / 'entry.tmp'
                     with scratch.open('xb') as dest:
                         if 'members' in spec:
-                            with source.open(rel) as stream:
+                            with source.open(member[rel]) as stream:
                                 shutil.copyfileobj(stream, dest, 1024 * 1024)
                         else:
                             shutil.copyfileobj(source, dest, 1024 * 1024)

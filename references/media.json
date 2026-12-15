@@ -3097,7 +3097,8 @@
         "sha256": "99a0bb384617093c54de85c4680956c8a97975d027e6d5218444a403ecb7ce92",
         "size": 59241958
       }
-    }
+    },
+    "install_dir": "montage"
   },
   "Blender-Winter-R16.zip": {
     "sha256": "664cef2affd01e1e2bfe9149f05651f2cecb8e23f20c29c891ec90f00cfc247c",
@@ -3123,6 +3124,7 @@
         "sha256": "324b78d179bd562612557f33169edb78543a382b036f80e80417fb468b63e03b",
         "size": 26805851
       }
-    }
+    },
+    "install_dir": "montage"
   }
 }
