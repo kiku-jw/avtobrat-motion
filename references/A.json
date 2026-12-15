@@ -1,0 +1,1032 @@
+{
+  "duration": 30.0,
+  "LUFS-I": -13.098135278332371,
+  "truePeak": -1.9709986561139505,
+  "limiting": [
+    1.56,
+    0.019,
+    3.5
+  ],
+  "music": {
+    "path": "stage/library/music/mk677.mp3",
+    "sha256": "64e5f57f3ba59c82b8f52b6b63f577ff68bc1620d1a4c5e0c1fdcfe098b1101a",
+    "title": "Epical Drums 02",
+    "artist": "Grigoriy Nuzhny",
+    "source": "https://mixkit.co/free-stock-music/cinematic/",
+    "terms": "https://mixkit.co/license/modal/musicFree/"
+  },
+  "sources": [
+    {
+      "path": "library/fx/155385.mp3",
+      "sha256": "4e32df7ccb64ed54747f958cb97392dc47ec6bec5309c071e4739a07c75c4348",
+      "title": "3 Analog Camera Shutters",
+      "creator": "jgrzinich",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/jgrzinich/sounds/155385"
+    },
+    {
+      "path": "stage/library/fx/323368.mp3",
+      "sha256": "073181fa6553de7a93a481da4b7513c40ceda5d3cf2b4afc83e58b29493dc140",
+      "title": "Metal Slide 1",
+      "creator": "Sethroph",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Sethroph/sounds/323368"
+    },
+    {
+      "path": "stage/library/fx/333320.mp3",
+      "sha256": "9b4219ec7516d471af03c0cfcd7536539902fc9ea0b9a85631640ade6d729183",
+      "title": "Auto Interior: Start, Shift & Accelerate",
+      "creator": "producerdan",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/producerdan/sounds/333320"
+    },
+    {
+      "path": "library/fx/335345.mp3",
+      "sha256": "9db39568d7b37cdf461bcecc45c48ffd263bb60f4243e0c756c175a1f2a5f22f",
+      "title": "AUDIO M4 WAV.wav",
+      "creator": "Andreabarata",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Andreabarata/sounds/335345"
+    },
+    {
+      "path": "stage/library/fx/338220.mp3",
+      "sha256": "6591ed959f00fb5ad58bd93eeebacaacb2b9bb5e10bb88c363d6dbb0b5f930df",
+      "title": "Camera shutter analogue film SLR 1/4 01",
+      "creator": "cabled_mess",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/cabled_mess/sounds/338220"
+    },
+    {
+      "path": "stage/library/fx/344463.mp3",
+      "sha256": "7a59990b162d52edda671d417b5d71dd6cab2edf97940243c6311d27ccc3ff09",
+      "title": "Soft Rain on Car Windshield.wav",
+      "creator": "eRobb4",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/eRobb4/sounds/344463"
+    },
+    {
+      "path": "stage/library/fx/345329.mp3",
+      "sha256": "07baf43c57f70f37bbd657d46e11c892901ba587370361df0f5bbd0e462d1062",
+      "title": "RFX_Aceleration Inside the Car.wav",
+      "creator": "willybilly1984",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/willybilly1984/sounds/345329"
+    },
+    {
+      "path": "stage/library/fx/369962.mp3",
+      "sha256": "50316e4471d665fda9f264bfc7d917cc99f3fe9a98858cdb1c67df59a6380856",
+      "title": "Reverb metal hits.wav",
+      "creator": "eneibol",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/eneibol/sounds/369962"
+    },
+    {
+      "path": "stage/library/fx/399011.mp3",
+      "sha256": "60ea80a5432521f60c5ae55d48ff85c0de829dfe696574b9e297768636ebe061",
+      "title": "wrench 02.wav",
+      "creator": "Anthousai",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Anthousai/sounds/399011"
+    },
+    {
+      "path": "stage/library/fx/399012.mp3",
+      "sha256": "53b6157d584d257107ba1c9153903a2d6ff8ec3bbc0a10a8f571731fd3c72325",
+      "title": "wrench 01.wav",
+      "creator": "Anthousai",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Anthousai/sounds/399012"
+    },
+    {
+      "path": "stage/library/fx/448403.mp3",
+      "sha256": "ba414e5d27ed68a31afd49a361c783da88a50171d48e1e249f832407554343c1",
+      "title": "Metal Slide 4",
+      "creator": "LordForklift",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/LordForklift/sounds/448403"
+    },
+    {
+      "path": "library/fx/453404.mp3",
+      "sha256": "f952faaef05ea076ef3c7c625f15903f9b71af56e9e823cf1610e8ce101aca1e",
+      "title": "auto pass fast speed under-inflated tire low air rubber whine doppler.flac",
+      "creator": "kyles",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/kyles/sounds/453404"
+    },
+    {
+      "path": "library/fx/454213.mp3",
+      "sha256": "09aa04f7ef3b9a4479a01145e193df17c23d04510f1c6095e89fee011414ed50",
+      "title": "swirling winter wind gusty grains sand.flac",
+      "creator": "kyles",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/kyles/sounds/454213"
+    },
+    {
+      "path": "library/fx/466716.mp3",
+      "sha256": "5e7bb68768fd2d14037905a449d8e26766e3a50b023e434780a058a0830c0d90",
+      "title": "1 Inch Impact Gun.wav",
+      "creator": "dudebrobrodude",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/dudebrobrodude/sounds/466716"
+    },
+    {
+      "path": "library/fx/478597.mp3",
+      "sha256": "df50f78371c247ecc06db83175b15dff70fcd9c369869cfc80b9b901b4aa9e72",
+      "title": "Car, BMW M6, Start, Idle, Accelerate",
+      "creator": "Kinoton",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Kinoton/sounds/478597"
+    },
+    {
+      "path": "stage/library/fx/496171.mp3",
+      "sha256": "911e96ceaaa27885a71aacdfd08846916e1cd49aab005f4482071fcbd5d66844",
+      "title": "Import car revs on Chassis Dyno with Turbo.wav",
+      "creator": "editboy23",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/editboy23/sounds/496171"
+    },
+    {
+      "path": "stage/library/fx/516487.mp3",
+      "sha256": "0bd0aef9d7842ff4befa9a8f61706bff93d4110da7a472aa27c2294b77cb057f",
+      "title": "Old SLR film camera handling sounds",
+      "creator": "khenshom",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/khenshom/sounds/516487"
+    },
+    {
+      "path": "stage/library/fx/516490.mp3",
+      "sha256": "d3fc61a2b1e65ca624a3da2e926c08f5fdea7a79acd56ada164bda72ea0936e5",
+      "title": "Old SLR manual lens - Taking out and putting back in camera",
+      "creator": "khenshom",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/khenshom/sounds/516490"
+    },
+    {
+      "path": "stage/library/fx/536187.mp3",
+      "sha256": "b6797e292769638064ae6eb4908e4330b59340e24c63e73faaec423f084b7219",
+      "title": "Leather Creak / Stretching",
+      "creator": "IENBA",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/IENBA/sounds/536187"
+    },
+    {
+      "path": "stage/library/fx/563289.mp3",
+      "sha256": "957080c0df938528b38263ddc6422fe4d9154253304ece2dc4b9cb30abb29963",
+      "title": "Car driving through tunnel in rain (Interior)",
+      "creator": "Cinetony",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Cinetony/sounds/563289"
+    },
+    {
+      "path": "stage/library/fx/574251.mp3",
+      "sha256": "aa69de4126ef97191c23bfbff67d732b803be647496f7f5fcf69bfa9c95564be",
+      "title": "Car - Parking Brake.wav",
+      "creator": "MWsfx",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/MWsfx/sounds/574251"
+    },
+    {
+      "path": "library/fx/595082.mp3",
+      "sha256": "a11fea9511515e6936e0026ad1849defe21f332fd4b124bc460d1f523674fb4a",
+      "title": "wrench impact on bolt.wav",
+      "creator": "21100354",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/21100354/sounds/595082"
+    },
+    {
+      "path": "stage/library/fx/669623.mp3",
+      "sha256": "565a783fee236deafb4a480cc41ad3799517ba7688f8fec580120f26056626a4",
+      "title": "Car Engine Contact Recording-Mini Cooper S 2019_Gear Shift.wav",
+      "creator": "TheLittleCrow",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/TheLittleCrow/sounds/669623"
+    },
+    {
+      "path": "library/fx/669719.mp3",
+      "sha256": "da6f3b942234966737112da0e06fc3638b5602e8ffbe711f863abbcb3ef3eba4",
+      "title": "heavy thumps on stone.wav",
+      "creator": "vestibule-door",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/vestibule-door/sounds/669719"
+    },
+    {
+      "path": "library/fx/697835.mp3",
+      "sha256": "b687c0170e6c7ccffdc2401884a336394ff9ffc375d104cd15af1f41faf9f9ac",
+      "title": "Shifting Lotus Elise 1-6-1 Engine Bay",
+      "creator": "conicity",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/conicity/sounds/697835"
+    },
+    {
+      "path": "library/fx/697836.mp3",
+      "sha256": "84ab87dfbe27689aab85fc08834d8faa519c36c8da3a7c1c0bebe469d05be862",
+      "title": "Shifting Lotus Elise 1-6 Interior",
+      "creator": "conicity",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/conicity/sounds/697836"
+    },
+    {
+      "path": "stage/library/fx/708723.mp3",
+      "sha256": "b41a39f8a2c6007cef21835adb9b63be552d55031169a104dfa7e2e230c18983",
+      "title": "car-029.wav",
+      "creator": "akahukas",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/akahukas/sounds/708723"
+    },
+    {
+      "path": "stage/library/fx/82366.mp3",
+      "sha256": "1278b9e2cbc567b635fd85643086749ee93ea8c20a7893247df5fcceca872f21",
+      "title": "Rain on Car Hood.WAV",
+      "creator": "gynation",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/gynation/sounds/82366"
+    },
+    {
+      "path": "stage/library/fx/83742.mp3",
+      "sha256": "f9c718a67af9e7e58cd923e046d019a54061fcad227a13ab01875436bfa7546e",
+      "title": "waterdropsonbarrelRSF.aif",
+      "creator": "bsumusictech",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/bsumusictech/sounds/83742"
+    },
+    {
+      "path": "stage/library/fx/87149.mp3",
+      "sha256": "de45a4584f323ccd0ce91b47d1736770e356378e3a1d2f990cf10d54524dd2b2",
+      "title": "dslr-shutter.wav",
+      "creator": "benjohansen",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/benjohansen/sounds/87149"
+    }
+  ],
+  "events": [
+    [
+      0.0,
+      "Epical Drums 02",
+      677,
+      22.006,
+      0.0,
+      1.7531,
+      -19.72,
+      -9.25
+    ],
+    [
+      0.0,
+      "odometer drive",
+      399012,
+      0.0,
+      0.0,
+      1.352,
+      -29.9,
+      -7.0
+    ],
+    [
+      0.09094,
+      "BMW ignition",
+      478597,
+      0.253,
+      -0.021,
+      1.5508,
+      -18.9,
+      -9.4
+    ],
+    [
+      0.10125,
+      "starter solenoid",
+      333320,
+      1.024,
+      -0.0085,
+      0.8455,
+      -25.8,
+      -12.8
+    ],
+    [
+      1.02609,
+      "six cylinder pickup",
+      335345,
+      181.303,
+      0.5699,
+      1.8858,
+      -17.3,
+      -5.6
+    ],
+    [
+      1.16109,
+      "odometer stop",
+      399011,
+      0.083,
+      1.0678,
+      1.4185,
+      -26.1,
+      -8.6
+    ],
+    [
+      1.94859,
+      "idle behind the answer",
+      335345,
+      177.0,
+      1.593,
+      2.979,
+      -33.5,
+      -20.8
+    ],
+    [
+      1.95141,
+      "focus drive",
+      516490,
+      3.937,
+      1.714,
+      2.2381,
+      -27.1,
+      -6.0
+    ],
+    [
+      2.32734,
+      "iris spring",
+      516487,
+      5.326,
+      2.2307,
+      2.5506,
+      -27.8,
+      -5.4
+    ],
+    [
+      2.60344,
+      "curtain opens",
+      87149,
+      0.024,
+      2.5764,
+      2.8479,
+      -20.4,
+      -5.2
+    ],
+    [
+      2.71078,
+      "camera wind",
+      454213,
+      31.35,
+      2.2728,
+      2.9658,
+      -22.6,
+      -11.6
+    ],
+    [
+      2.80734,
+      "low metal contact",
+      669719,
+      0.674,
+      2.7393,
+      3.5133,
+      -20.3,
+      -10.2
+    ],
+    [
+      2.8125,
+      "Epical Drums 02",
+      677,
+      70.005,
+      2.6555,
+      6.5625,
+      -15.38,
+      -4.37
+    ],
+    [
+      3.86578,
+      "engine rocks in studio",
+      478597,
+      14.784,
+      2.6768,
+      5.3534,
+      -21.5,
+      -13.3
+    ],
+    [
+      4.82297,
+      "long orbit pass",
+      453404,
+      3.153,
+      3.7602,
+      6.2968,
+      -26.1,
+      -13.3
+    ],
+    [
+      5.37656,
+      "camera wind",
+      454213,
+      43.93,
+      4.5335,
+      6.2435,
+      -23.0,
+      -12.0
+    ],
+    [
+      6.36516,
+      "shutter winds",
+      338220,
+      0.036,
+      6.3223,
+      6.7242,
+      -27.9,
+      -5.8
+    ],
+    [
+      6.53344,
+      "flash at badge",
+      155385,
+      10.075,
+      6.4623,
+      6.9415,
+      -20.7,
+      -4.6
+    ],
+    [
+      6.5625,
+      "Epical Drums 02",
+      677,
+      62.006,
+      6.5625,
+      8.4375,
+      -25.6,
+      -15.49
+    ],
+    [
+      6.76125,
+      "rain on windscreen",
+      344463,
+      13.083,
+      6.4268,
+      8.5952,
+      -28.4,
+      -11.6
+    ],
+    [
+      6.87656,
+      "rain on the hood",
+      82366,
+      3.508,
+      6.5747,
+      7.8969,
+      -29.3,
+      -9.1
+    ],
+    [
+      7.32516,
+      "single drop",
+      83742,
+      1.493,
+      7.2612,
+      7.509,
+      -28.2,
+      -13.3
+    ],
+    [
+      7.58719,
+      "spray clings to the paint",
+      82366,
+      6.617,
+      7.1488,
+      8.0627,
+      -30.1,
+      -11.5
+    ],
+    [
+      8.13938,
+      "camera wind",
+      454213,
+      37.12,
+      7.6672,
+      8.5482,
+      -19.7,
+      -7.7
+    ],
+    [
+      8.4375,
+      "Epical Drums 02",
+      677,
+      82.005,
+      8.3955,
+      12.1875,
+      -16.76,
+      -6.53
+    ],
+    [
+      8.49703,
+      "light relay",
+      516487,
+      5.326,
+      8.3892,
+      8.8279,
+      -26.9,
+      -5.7
+    ],
+    [
+      8.67047,
+      "lens pullback",
+      516487,
+      7.77,
+      8.3785,
+      9.091,
+      -31.3,
+      -12.2
+    ],
+    [
+      9.55875,
+      "marque rising",
+      323368,
+      0.241,
+      9.2393,
+      10.0125,
+      -23.4,
+      -6.3
+    ],
+    [
+      9.79266,
+      "plate 1",
+      595082,
+      2.845,
+      9.7404,
+      10.0133,
+      -25.4,
+      -10.6
+    ],
+    [
+      9.89438,
+      "plate 2",
+      595082,
+      0.228,
+      9.8549,
+      10.0612,
+      -30.2,
+      -14.9
+    ],
+    [
+      9.96469,
+      "plate 3",
+      595082,
+      1.199,
+      9.9214,
+      10.1476,
+      -30.6,
+      -15.7
+    ],
+    [
+      9.97406,
+      "mass of the sign",
+      369962,
+      8.195,
+      9.8394,
+      11.7911,
+      -23.2,
+      -11.7
+    ],
+    [
+      10.03453,
+      "plate 4",
+      595082,
+      2.005,
+      9.9861,
+      10.2389,
+      -29.6,
+      -15.0
+    ],
+    [
+      10.17609,
+      "plate 5",
+      595082,
+      4.403,
+      10.1106,
+      10.4527,
+      -23.1,
+      -8.8
+    ],
+    [
+      10.20609,
+      "low metal contact",
+      669719,
+      4.559,
+      10.1168,
+      11.1327,
+      -19.6,
+      -9.1
+    ],
+    [
+      11.89594,
+      "idle under the profile",
+      335345,
+      178.674,
+      10.4539,
+      12.7514,
+      -26.6,
+      -13.4
+    ],
+    [
+      12.18281,
+      "camera wind",
+      454213,
+      54.79,
+      11.6019,
+      12.4178,
+      -20.9,
+      -10.6
+    ],
+    [
+      12.1875,
+      "Epical Drums 02",
+      677,
+      86.005,
+      12.1735,
+      17.8125,
+      -18.17,
+      -8.37
+    ],
+    [
+      12.27562,
+      "M4 twin blip",
+      335345,
+      163.59,
+      11.8395,
+      15.0141,
+      -16.8,
+      -5.7
+    ],
+    [
+      13.91766,
+      "tunnel road texture",
+      563289,
+      5.176,
+      13.0845,
+      17.1472,
+      -28.7,
+      -19.6
+    ],
+    [
+      13.97438,
+      "low metal contact",
+      669719,
+      3.191,
+      13.874,
+      15.0156,
+      -20.9,
+      -12.6
+    ],
+    [
+      14.47641,
+      "car launches under roof",
+      478597,
+      16.963,
+      13.926,
+      17.0095,
+      -16.9,
+      -10.8
+    ],
+    [
+      15.88453,
+      "turbo unload at the brake shot",
+      496171,
+      9.355,
+      14.6559,
+      16.5382,
+      -20.3,
+      -12.0
+    ],
+    [
+      15.88734,
+      "road flashes past",
+      453404,
+      3.142,
+      14.3905,
+      17.9732,
+      -18.4,
+      -5.1
+    ],
+    [
+      16.08797,
+      "rolling bearing",
+      448403,
+      0.496,
+      15.676,
+      17.1008,
+      -30.8,
+      -18.5
+    ],
+    [
+      16.2675,
+      "rotor rings",
+      466716,
+      1.591,
+      15.9137,
+      18.4584,
+      -30.0,
+      -16.2
+    ],
+    [
+      16.55484,
+      "tread speed ramp",
+      708723,
+      2.048,
+      15.4628,
+      17.4447,
+      -23.3,
+      -8.3
+    ],
+    [
+      17.66719,
+      "under load",
+      496171,
+      9.263,
+      16.3573,
+      17.9683,
+      -17.6,
+      -9.1
+    ],
+    [
+      17.73141,
+      "camera wind",
+      454213,
+      63.68,
+      17.3564,
+      18.0064,
+      -22.6,
+      -11.6
+    ],
+    [
+      17.8125,
+      "Epical Drums 02",
+      677,
+      98.005,
+      17.7455,
+      19.6828,
+      -21.13,
+      -11.89
+    ],
+    [
+      18.46922,
+      "from inside",
+      669623,
+      3.571,
+      16.8947,
+      20.4632,
+      -19.1,
+      -6.3
+    ],
+    [
+      18.49547,
+      "stitch and leather",
+      536187,
+      1.088,
+      18.2468,
+      18.9968,
+      -30.4,
+      -7.3
+    ],
+    [
+      18.73781,
+      "fourth gear engages",
+      697836,
+      8.344,
+      18.3926,
+      19.4293,
+      -16.7,
+      -4.6
+    ],
+    [
+      18.74578,
+      "transmission mount",
+      697835,
+      8.321,
+      18.6072,
+      19.1777,
+      -21.9,
+      -13.5
+    ],
+    [
+      18.92344,
+      "through the firewall",
+      563289,
+      11.044,
+      17.7525,
+      20.0598,
+      -25.6,
+      -15.8
+    ],
+    [
+      19.16578,
+      "back on the throttle",
+      345329,
+      10.033,
+      18.5234,
+      19.8828,
+      -19.8,
+      -14.4
+    ],
+    [
+      19.70437,
+      "rear axle settles",
+      669719,
+      4.562,
+      19.5981,
+      20.2567,
+      -22.3,
+      -12.6
+    ],
+    [
+      19.74656,
+      "brake catches",
+      574251,
+      0.668,
+      19.6779,
+      19.9945,
+      -29.6,
+      -14.0
+    ],
+    [
+      20.17219,
+      "metal cools",
+      516487,
+      6.841,
+      20.0784,
+      20.4551,
+      -34.4,
+      -10.0
+    ],
+    [
+      20.31047,
+      "low idle after stop",
+      335345,
+      176.73,
+      19.4922,
+      21.828,
+      -25.8,
+      -12.7
+    ],
+    [
+      21.54703,
+      "camera wind",
+      454213,
+      83.14,
+      20.5734,
+      21.7814,
+      -21.8,
+      -8.5
+    ],
+    [
+      21.5625,
+      "Epical Drums 02",
+      677,
+      102.005,
+      21.4525,
+      27.1875,
+      -16.38,
+      -7.41
+    ],
+    [
+      21.57047,
+      "low metal contact",
+      669719,
+      5.862,
+      21.4821,
+      22.4869,
+      -20.2,
+      -10.8
+    ],
+    [
+      22.09219,
+      "mountain air",
+      454213,
+      19.38,
+      21.3355,
+      26.3855,
+      -28.0,
+      -16.7
+    ],
+    [
+      25.22906,
+      "engine into optics",
+      478597,
+      17.014,
+      24.2781,
+      27.2061,
+      -19.4,
+      -11.3
+    ],
+    [
+      25.48688,
+      "projector click",
+      516487,
+      4.834,
+      25.4288,
+      25.7215,
+      -28.8,
+      -5.8
+    ],
+    [
+      26.45203,
+      "camera wind",
+      454213,
+      92.331,
+      25.726,
+      26.789,
+      -20.8,
+      -9.5
+    ],
+    [
+      26.88797,
+      "iris closes into the lens",
+      516490,
+      8.33,
+      26.4884,
+      27.2055,
+      -27.4,
+      -6.7
+    ],
+    [
+      26.99016,
+      "curtain return",
+      338220,
+      0.405,
+      26.9018,
+      27.1861,
+      -23.9,
+      -5.7
+    ],
+    [
+      27.03422,
+      "low metal contact",
+      669719,
+      0.674,
+      26.9456,
+      27.9535,
+      -23.4,
+      -13.6
+    ],
+    [
+      27.1875,
+      "Epical Drums 02",
+      677,
+      114.005,
+      27.1595,
+      30.0,
+      -17.44,
+      -8.04
+    ],
+    [
+      27.22687,
+      "optics resonance",
+      369962,
+      8.196,
+      27.1978,
+      30.2765,
+      -28.4,
+      -18.8
+    ],
+    [
+      27.24047,
+      "iris ring returns",
+      399012,
+      24.536,
+      26.8915,
+      27.9093,
+      -25.8,
+      -8.0
+    ],
+    [
+      28.71984,
+      "engine lingers in the dark",
+      478597,
+      5.368,
+      27.0393,
+      30.1259,
+      -29.4,
+      -24.5
+    ],
+    [
+      28.76719,
+      "closing air",
+      454213,
+      29.63,
+      26.9994,
+      30.2175,
+      -32.2,
+      -21.1
+    ],
+    [
+      29.72344,
+      "aperture ratchet",
+      516487,
+      7.765,
+      29.5372,
+      29.9857,
+      -26.7,
+      -6.6
+    ],
+    [
+      29.86641,
+      "end click",
+      87149,
+      0.023,
+      29.8446,
+      30.0662,
+      -23.1,
+      -7.2
+    ]
+  ]
+}

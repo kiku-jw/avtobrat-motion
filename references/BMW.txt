@@ -1,0 +1,7 @@
+Car base geometry only — Mike Pan and Morgan McGuire, BMW, 17 April 2019. CC0 / public domain as stated in the actual archive manifest.
+https://casual-effects.com/g3d/data10/research/model/bmw/info.js
+https://casual-effects.com/g3d/data10/research/model/bmw/bmw.zip
+Morgan McGuire, Computer Graphics Archive, July 2017 (https://casual-effects.com/data)
+https://mikepan.com/bmw.html
+Model and power data — https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-1er-m-coupe.html
+No source photos or listings in the film. Condition, price and mileage are staged.

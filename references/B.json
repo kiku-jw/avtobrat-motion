@@ -1,0 +1,1421 @@
+{
+  "duration": 30.0,
+  "LUFS-I": -13.056311108768405,
+  "truePeak": -1.889997895700111,
+  "limiting": [
+    2.54,
+    0.132,
+    18.0
+  ],
+  "music": {
+    "path": "library/music/mk318.mp3",
+    "sha256": "a19b06b5e93305d0fadb3080c4e2556bffd9ae647149a5e81ab3aced0d03b881",
+    "title": "Thunder",
+    "artist": "Arulo",
+    "source": "https://mixkit.co/free-stock-music/hip-hop/",
+    "terms": "https://mixkit.co/license/modal/musicFree/"
+  },
+  "sources": [
+    {
+      "path": "stage/library/fx/141284.mp3",
+      "sha256": "e44fba944e7217be121f861810b0ca4ed0a0681219309ac7e63bf2714687ef79",
+      "title": "stone on thin ice.wav",
+      "creator": "mannhawks",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/mannhawks/sounds/141284"
+    },
+    {
+      "path": "stage/library/fx/177217.mp3",
+      "sha256": "41eeb59634b26337649bba5564e8da7174e89d0b885e567a641e665c5b9c463d",
+      "title": "Ice Crack 5.wav",
+      "creator": "ecfike",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/ecfike/sounds/177217"
+    },
+    {
+      "path": "stage/library/fx/177219.mp3",
+      "sha256": "0dafaac38dd390277ea0ba0734c84038dc7a51499a4ef469f70cb4d73b9b8270",
+      "title": "Ice Crack 9.wav",
+      "creator": "ecfike",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/ecfike/sounds/177219"
+    },
+    {
+      "path": "stage/library/fx/262634.mp3",
+      "sha256": "b8acf55bc2066d2129e8b784766eb073475a2068aef20e106aae3c219eede620",
+      "title": "Ice Crack 2",
+      "creator": "j_p_higgins",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/j_p_higgins/sounds/262634"
+    },
+    {
+      "path": "stage/library/fx/268862.mp3",
+      "sha256": "225236e0079d12e3f552ec49d31ae35f3db58d9d70581c6039a0326e02e3b1be",
+      "title": "Slow Cracking Ice",
+      "creator": "PhilllChabbb",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/PhilllChabbb/sounds/268862"
+    },
+    {
+      "path": "stage/library/fx/323368.mp3",
+      "sha256": "073181fa6553de7a93a481da4b7513c40ceda5d3cf2b4afc83e58b29493dc140",
+      "title": "Metal Slide 1",
+      "creator": "Sethroph",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Sethroph/sounds/323368"
+    },
+    {
+      "path": "stage/library/fx/377484.mp3",
+      "sha256": "676e0a90b21cc04ca1f0bd0c15265ae31e06a60064c649ce799c2f0d48573210",
+      "title": "Ice breaking",
+      "creator": "sim2710",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/sim2710/sounds/377484"
+    },
+    {
+      "path": "library/fx/384424.mp3",
+      "sha256": "b7a42b15679bc14d86030aca5e5207363b2687b96a4f385ff8e79c42f5af64a6",
+      "title": "Footstep in the snow_04 [RAW]",
+      "creator": "cabled_mess",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/cabled_mess/sounds/384424"
+    },
+    {
+      "path": "stage/library/fx/399012.mp3",
+      "sha256": "53b6157d584d257107ba1c9153903a2d6ff8ec3bbc0a10a8f571731fd3c72325",
+      "title": "wrench 01.wav",
+      "creator": "Anthousai",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Anthousai/sounds/399012"
+    },
+    {
+      "path": "stage/library/fx/420392.mp3",
+      "sha256": "fa37421e1c086b9777f9295f2c230090f11ac2d196dd6609a0613200c7a59958",
+      "title": "Sliding on a frozen asphalt road.wav",
+      "creator": "Magdaadga",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Magdaadga/sounds/420392"
+    },
+    {
+      "path": "library/fx/445781.mp3",
+      "sha256": "4f9f91755151e215f503cc86cff96a4e8a9e41f6444d9e4ca438191a94b150ba",
+      "title": "Punching rubber tire.WAV",
+      "creator": "DDT197",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/DDT197/sounds/445781"
+    },
+    {
+      "path": "stage/library/fx/448403.mp3",
+      "sha256": "ba414e5d27ed68a31afd49a361c783da88a50171d48e1e249f832407554343c1",
+      "title": "Metal Slide 4",
+      "creator": "LordForklift",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/LordForklift/sounds/448403"
+    },
+    {
+      "path": "stage/library/fx/450715.mp3",
+      "sha256": "e9a0129a3e5e7ead111392f16625a1b9b59460cd11d4ab8a70f34443ce76c42a",
+      "title": "auto car passby slow on snow crunchy.flac",
+      "creator": "kyles",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/kyles/sounds/450715"
+    },
+    {
+      "path": "library/fx/450848.mp3",
+      "sha256": "55a23a33ebf0d45c2f108b0305421ace36a9badde78f2cec02896c8e2f9c1148",
+      "title": "snow block of snow igloo brick put down crunch or hit or pat (works at low level).wav",
+      "creator": "kyles",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/kyles/sounds/450848"
+    },
+    {
+      "path": "library/fx/451964.mp3",
+      "sha256": "9ecf03b6bd42f0dd405602f97197696a2de8576312ef2e254e77ab8e37f9a00d",
+      "title": "footsteps heavy rubber boots deep melty crusty snow little trips catch boot.flac",
+      "creator": "kyles",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/kyles/sounds/451964"
+    },
+    {
+      "path": "library/fx/451981.mp3",
+      "sha256": "c18bee902fd6ee3427a15663d4b7c0b32ea7908ce5358b079a6f76c9bb9a18be",
+      "title": "footsteps heavy rubber boots forest deep packed snow small steps like scuffs.flac",
+      "creator": "kyles",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/kyles/sounds/451981"
+    },
+    {
+      "path": "stage/library/fx/452229.mp3",
+      "sha256": "016db0bbc430d1145064fa049d29f2dc5db351ae37bb1ed6c5a837c3098b420d",
+      "title": "footsteps ice snow melted surface lake ice crushing cracking wet.flac",
+      "creator": "kyles",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/kyles/sounds/452229"
+    },
+    {
+      "path": "library/fx/454213.mp3",
+      "sha256": "09aa04f7ef3b9a4479a01145e193df17c23d04510f1c6095e89fee011414ed50",
+      "title": "swirling winter wind gusty grains sand.flac",
+      "creator": "kyles",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/kyles/sounds/454213"
+    },
+    {
+      "path": "library/fx/466716.mp3",
+      "sha256": "5e7bb68768fd2d14037905a449d8e26766e3a50b023e434780a058a0830c0d90",
+      "title": "1 Inch Impact Gun.wav",
+      "creator": "dudebrobrodude",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/dudebrobrodude/sounds/466716"
+    },
+    {
+      "path": "stage/library/fx/506426.mp3",
+      "sha256": "d74449b172724811ee1f1e73e0e65d0cb8a0882dcf59ecae7a036e89b3e35461",
+      "title": "Walking Away in Snowy Ice",
+      "creator": "sandralaughs",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/sandralaughs/sounds/506426"
+    },
+    {
+      "path": "library/fx/551497.mp3",
+      "sha256": "d8cb545a0c07a79c838d3a482b178c4cdc5011b9b79e1599a6265ec4a11549cb",
+      "title": "ratchet socket wrench tool",
+      "creator": "AlaskaRobotics",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/AlaskaRobotics/sounds/551497"
+    },
+    {
+      "path": "stage/library/fx/592379.mp3",
+      "sha256": "342085da22ff566a83acd2896175e71af57e2e9c200d2b49dea0c7f94456473e",
+      "title": "Ski passby",
+      "creator": "cribbler",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/cribbler/sounds/592379"
+    },
+    {
+      "path": "stage/library/fx/593623.mp3",
+      "sha256": "0cfd67db2adb3ea91dcaf75778a30895c5008b1ed76a1e045505885e7112ab6b",
+      "title": "Skates on Ice.wav",
+      "creator": "Rehanjo",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Rehanjo/sounds/593623"
+    },
+    {
+      "path": "library/fx/595082.mp3",
+      "sha256": "a11fea9511515e6936e0026ad1849defe21f332fd4b124bc460d1f523674fb4a",
+      "title": "wrench impact on bolt.wav",
+      "creator": "21100354",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/21100354/sounds/595082"
+    },
+    {
+      "path": "stage/library/fx/612662.mp3",
+      "sha256": "f2ebbd60e0cf082e1c1aa1908b5e28aaf7d8e1fb9517388f0aecde5ec03065b1",
+      "title": "Snowboard_Slide_Loop_Mono_04.wav",
+      "creator": "Nox_Sound",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Nox_Sound/sounds/612662"
+    },
+    {
+      "path": "stage/library/fx/612665.mp3",
+      "sha256": "b87b574d661c93c28602d9ba7751b91d6bd11cc176eb8a70b79a759121982f65",
+      "title": "Snowboard_Slide_Loop_Mono_01.wav",
+      "creator": "Nox_Sound",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Nox_Sound/sounds/612665"
+    },
+    {
+      "path": "stage/library/fx/621138.mp3",
+      "sha256": "59b56f21fd5ac539bc1b5ec1323ebe8ac0e86ea3f7a1ce31ceff729d1aa4ca5d",
+      "title": "Ice_Bending_01.flac",
+      "creator": "Foleyhaven",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Foleyhaven/sounds/621138"
+    },
+    {
+      "path": "library/fx/669719.mp3",
+      "sha256": "da6f3b942234966737112da0e06fc3638b5602e8ffbe711f863abbcb3ef3eba4",
+      "title": "heavy thumps on stone.wav",
+      "creator": "vestibule-door",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/vestibule-door/sounds/669719"
+    },
+    {
+      "path": "stage/library/fx/708700.mp3",
+      "sha256": "170a748a1b325face3b73d6666db9da1181123cd9ddf26a9d126f3cf0686cc35",
+      "title": "car-006.wav",
+      "creator": "akahukas",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/akahukas/sounds/708700"
+    },
+    {
+      "path": "stage/library/fx/708706.mp3",
+      "sha256": "998520133db727dac7ff6be6436c359ca9082c48d0395cf1bdc6716d7564a168",
+      "title": "car-012.wav",
+      "creator": "akahukas",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/akahukas/sounds/708706"
+    },
+    {
+      "path": "stage/library/fx/713619.mp3",
+      "sha256": "328c9c403923042be008781f427617f7247bb1b427600d8119dc2d0c935e4a3a",
+      "title": "Car14.m4a",
+      "creator": "ihaevevaa",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/ihaevevaa/sounds/713619"
+    },
+    {
+      "path": "stage/library/fx/730045.mp3",
+      "sha256": "20bf400f0e33b8d367972a0cfc16d4ccb519f25a89ba463986623e1d2834e3ee",
+      "title": "Bike Tire Gravel 1",
+      "creator": "Geoff-Bremner-Audio",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Geoff-Bremner-Audio/sounds/730045"
+    },
+    {
+      "path": "stage/library/fx/730046.mp3",
+      "sha256": "f0c9c476badd154cfa435e6f1024394b507abe804cd3a311b4d121d618b5723d",
+      "title": "Bike Tire Gravel 2",
+      "creator": "Geoff-Bremner-Audio",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Geoff-Bremner-Audio/sounds/730046"
+    },
+    {
+      "path": "library/fx/730974.mp3",
+      "sha256": "5b46938f036c482dd09564833180aaf903451935aaedc1ff95c8564a14b69147",
+      "title": "Bike Drop Front Tire 2",
+      "creator": "Geoff-Bremner-Audio",
+      "license": "cc0",
+      "foreign_landing_url": "https://freesound.org/people/Geoff-Bremner-Audio/sounds/730974"
+    }
+  ],
+  "events": [
+    [
+      -0.0214,
+      "resonance of the alloy",
+      466716,
+      1.587,
+      -0.1231,
+      4.1053,
+      -29.7,
+      -17.7
+    ],
+    [
+      0.0,
+      "icy wind",
+      454213,
+      81.56,
+      0.0,
+      31.0,
+      -23.9,
+      -12.7
+    ],
+    [
+      0.0,
+      "resonance of the alloy",
+      466716,
+      1.589,
+      -0.0515,
+      2.7038,
+      -31.5,
+      -20.1
+    ],
+    [
+      0.0814,
+      "rim glint",
+      466716,
+      1.589,
+      0.0185,
+      1.3613,
+      -32.0,
+      -17.9
+    ],
+    [
+      0.1543,
+      "frost line",
+      177219,
+      1.289,
+      0.0079,
+      0.49,
+      -27.9,
+      -5.1
+    ],
+    [
+      0.3831,
+      "frost filaments",
+      177217,
+      1.572,
+      0.1659,
+      1.3569,
+      -31.3,
+      -6.4
+    ],
+    [
+      1.1443,
+      "resonance of the alloy",
+      466716,
+      1.586,
+      1.0745,
+      3.9122,
+      -33.2,
+      -22.0
+    ],
+    [
+      1.7786,
+      "stem moves",
+      262634,
+      1.453,
+      0.09,
+      1.9736,
+      -30.9,
+      -14.3
+    ],
+    [
+      2.6271,
+      "ice peels from spokes",
+      268862,
+      9.314,
+      2.2224,
+      3.5366,
+      -21.7,
+      -5.8
+    ],
+    [
+      3.1886,
+      "lift in the wind",
+      454213,
+      32.8868,
+      1.9229,
+      3.6931,
+      -24.3,
+      -13.2
+    ],
+    [
+      3.3771,
+      "rim winds into place",
+      323368,
+      0.241,
+      3.2044,
+      3.5338,
+      -24.6,
+      -4.8
+    ],
+    [
+      3.3943,
+      "resonance of the alloy",
+      466716,
+      1.588,
+      3.3073,
+      8.6143,
+      -33.1,
+      -20.3
+    ],
+    [
+      3.4191,
+      "approach to metal",
+      141284,
+      0.339,
+      2.9849,
+      3.4718,
+      -30.6,
+      -12.4
+    ],
+    [
+      3.4286,
+      "Thunder by Arulo, source beat 100",
+      318,
+      63.157,
+      2.149,
+      8.579,
+      -12.402574804978926,
+      -3.5581918795593506
+    ],
+    [
+      3.4294,
+      "rubber springs",
+      445781,
+      0.763,
+      3.3959,
+      3.7095,
+      -21.1,
+      -5.5
+    ],
+    [
+      3.4341,
+      "metal edge",
+      595082,
+      3.527,
+      3.3325,
+      3.8765,
+      -22.0,
+      -7.4
+    ],
+    [
+      4.3243,
+      "rubber folds around rim",
+      445781,
+      0.0,
+      4.41,
+      5.8,
+      -24.9,
+      -9.7,
+      {
+        "contacts": 396,
+        "sources": [
+          399012,
+          445781,
+          730045,
+          730046
+        ]
+      }
+    ],
+    [
+      4.419,
+      "particles",
+      451981,
+      7.808,
+      4.1038,
+      4.8467,
+      -23.8,
+      -6.7
+    ],
+    [
+      4.6204,
+      "outer blocks",
+      730046,
+      0.55,
+      4.2634,
+      5.1343,
+      -29.3,
+      -4.7
+    ],
+    [
+      4.8626,
+      "mould joins",
+      445781,
+      2.615,
+      4.7572,
+      5.2552,
+      -24.0,
+      -10.7
+    ],
+    [
+      4.8626,
+      "soft tread press",
+      451964,
+      9.294,
+      4.5807,
+      5.4371,
+      -19.6,
+      -5.1
+    ],
+    [
+      5.3494,
+      "ribs align",
+      399012,
+      24.56,
+      4.9415,
+      5.7526,
+      -25.7,
+      -6.2
+    ],
+    [
+      5.8033,
+      "rubber springs",
+      445781,
+      4.438,
+      5.7693,
+      6.0873,
+      -23.5,
+      -12.6
+    ],
+    [
+      5.8629,
+      "marking sweep",
+      708700,
+      2.19,
+      4.7908,
+      6.987,
+      -30.0,
+      -15.8
+    ],
+    [
+      6.6493,
+      "retainer",
+      551497,
+      0.2,
+      6.4884,
+      6.9451,
+      -27.9,
+      -16.0
+    ],
+    [
+      6.7551,
+      "bearing slide",
+      448403,
+      0.498,
+      6.546,
+      7.4349,
+      -28.5,
+      -15.9
+    ],
+    [
+      6.8434,
+      "lift in the wind",
+      454213,
+      40.30616,
+      6.2701,
+      7.49,
+      -24.8,
+      -13.2
+    ],
+    [
+      7.3971,
+      "resonance of the alloy",
+      466716,
+      1.587,
+      7.2936,
+      12.2875,
+      -32.6,
+      -22.3
+    ],
+    [
+      8.0233,
+      "lift in the wind",
+      454213,
+      42.70127,
+      6.7982,
+      9.2984,
+      -29.9,
+      -17.2
+    ],
+    [
+      8.5714,
+      "Thunder by Arulo, source beat 104",
+      318,
+      65.683,
+      8.556,
+      11.171,
+      -14.465882561697969,
+      -4.389693249283166
+    ],
+    [
+      8.8329,
+      "rim curves in",
+      466716,
+      1.591,
+      8.149,
+      8.9379,
+      -30.2,
+      -15.4
+    ],
+    [
+      8.8629,
+      "rim seats",
+      595082,
+      2.841,
+      8.7813,
+      9.2797,
+      -20.6,
+      -7.3
+    ],
+    [
+      8.8667,
+      "low contact",
+      669719,
+      0.674,
+      8.8011,
+      9.4538,
+      -17.4,
+      -6.5
+    ],
+    [
+      9.2786,
+      "resonance of the alloy",
+      466716,
+      1.586,
+      9.2092,
+      13.1125,
+      -31.6,
+      -20.5
+    ],
+    [
+      9.2987,
+      "fastener 1",
+      595082,
+      0.228,
+      9.2328,
+      9.5798,
+      -24.9,
+      -10.7
+    ],
+    [
+      9.2987,
+      "short torque",
+      466716,
+      0.845,
+      9.0092,
+      9.6798,
+      -35.2,
+      -23.7
+    ],
+    [
+      9.4131,
+      "fastener 2",
+      595082,
+      1.196,
+      9.3365,
+      9.7398,
+      -30.2,
+      -15.6
+    ],
+    [
+      9.5271,
+      "fastener 3",
+      595082,
+      2.004,
+      9.4627,
+      9.8021,
+      -27.2,
+      -13.0
+    ],
+    [
+      9.6416,
+      "fastener 4",
+      595082,
+      5.287,
+      9.5749,
+      9.9258,
+      -26.5,
+      -12.5
+    ],
+    [
+      9.7551,
+      "fastener 5",
+      595082,
+      4.403,
+      9.6785,
+      10.0818,
+      -24.5,
+      -10.2
+    ],
+    [
+      10.017,
+      "rubber springs",
+      445781,
+      3.5,
+      9.9804,
+      10.3226,
+      -21.4,
+      -5.6
+    ],
+    [
+      10.0221,
+      "cap",
+      551497,
+      1.001,
+      9.9295,
+      10.2555,
+      -24.4,
+      -11.3
+    ],
+    [
+      10.3286,
+      "resonance of the alloy",
+      466716,
+      1.587,
+      10.2269,
+      14.9891,
+      -30.7,
+      -20.8
+    ],
+    [
+      10.4871,
+      "first trace",
+      262634,
+      0.925,
+      9.4646,
+      10.8739,
+      -29.4,
+      -5.8
+    ],
+    [
+      10.7314,
+      "tension propagates",
+      177219,
+      1.288,
+      10.4851,
+      11.0984,
+      -30.6,
+      -6.1
+    ],
+    [
+      10.8703,
+      "lift in the wind",
+      454213,
+      48.48068,
+      9.679,
+      11.1498,
+      -24.4,
+      -13.1
+    ],
+    [
+      11.0687,
+      "near shards",
+      268862,
+      10.32,
+      10.565,
+      12.0642,
+      -17.8,
+      -8.7
+    ],
+    [
+      11.1141,
+      "low contact",
+      669719,
+      3.191,
+      11.0082,
+      12.0612,
+      -16.9,
+      -8.5
+    ],
+    [
+      11.133,
+      "ice shelf",
+      377484,
+      3.286,
+      10.9859,
+      12.2029,
+      -19.6,
+      -3.9
+    ],
+    [
+      11.1557,
+      "resonance of the alloy",
+      466716,
+      1.591,
+      11.0675,
+      14.9057,
+      -32.2,
+      -18.8
+    ],
+    [
+      11.2119,
+      "fissure spreads",
+      621138,
+      0.044,
+      11.147,
+      11.715,
+      -24.9,
+      -4.5
+    ],
+    [
+      11.4274,
+      "ice spray",
+      452229,
+      9.581,
+      11.0558,
+      11.9842,
+      -22.7,
+      -7.1
+    ],
+    [
+      11.5127,
+      "fallout",
+      177217,
+      2.419,
+      11.1768,
+      12.0999,
+      -29.7,
+      -4.6
+    ],
+    [
+      11.6229,
+      "shoulder edge on ice",
+      708706,
+      0.656,
+      11.6229,
+      14.0108,
+      -25.0,
+      -9.7
+    ],
+    [
+      11.6619,
+      "ice under loaded rubber",
+      713619,
+      2.086,
+      11.6619,
+      13.9328,
+      -23.0,
+      -10.1
+    ],
+    [
+      11.7857,
+      "Thunder by Arulo, source beat 128",
+      318,
+      80.841,
+      11.767,
+      13.725,
+      -17.95815319839191,
+      -11.140945401341044
+    ],
+    [
+      11.7857,
+      "tread on ice",
+      445781,
+      0.0,
+      11.786,
+      13.72,
+      -26.1,
+      -11.7,
+      {
+        "contacts": 1500,
+        "sources": [
+          399012,
+          445781,
+          730045,
+          730046
+        ]
+      }
+    ],
+    [
+      11.8333,
+      "ice shower contacts ground",
+      592379,
+      0.778,
+      11.3219,
+      12.3844,
+      -23.5,
+      -11.1
+    ],
+    [
+      12.0746,
+      "faint passing scratch",
+      593623,
+      1.208,
+      12.0746,
+      13.6645,
+      -37.9,
+      -27.1
+    ],
+    [
+      12.2319,
+      "small grains on smooth ice",
+      420392,
+      15.447,
+      12.2319,
+      13.5527,
+      -33.6,
+      -19.3
+    ],
+    [
+      12.6934,
+      "snow pass slows into macro",
+      450715,
+      3.985,
+      12.6934,
+      16.4481,
+      -22.8,
+      -11.7
+    ],
+    [
+      13.2343,
+      "packing snow",
+      612665,
+      0.537,
+      13.2343,
+      16.5257,
+      -22.9,
+      -11.8
+    ],
+    [
+      13.41,
+      "compressed layer below the tread",
+      612662,
+      1.092,
+      13.41,
+      16.3114,
+      -29.6,
+      -19.7
+    ],
+    [
+      13.7143,
+      "Thunder by Arulo, source beat 132",
+      318,
+      83.367,
+      13.646,
+      16.295,
+      -15.851544597057421,
+      -9.45756884151693
+    ],
+    [
+      13.7143,
+      "tread in powder",
+      445781,
+      0.0,
+      13.715,
+      17.15,
+      -25.5,
+      -5.1,
+      {
+        "contacts": 162,
+        "sources": [
+          399012,
+          445781,
+          730045,
+          730046
+        ]
+      }
+    ],
+    [
+      13.7289,
+      "front lamella",
+      452229,
+      7.445,
+      13.4382,
+      14.1032,
+      -28.4,
+      -7.2
+    ],
+    [
+      13.9843,
+      "loose snow under rubber",
+      451981,
+      7.813,
+      13.4261,
+      14.9706,
+      -30.4,
+      -15.0
+    ],
+    [
+      14.4257,
+      "rubber flex",
+      506426,
+      3.122,
+      14.0912,
+      14.7824,
+      -35.3,
+      -22.9
+    ],
+    [
+      14.7244,
+      "sipes open",
+      452229,
+      1.775,
+      14.3893,
+      15.2356,
+      -30.2,
+      -11.8
+    ],
+    [
+      15.1346,
+      "last turn",
+      451964,
+      6.192,
+      14.8215,
+      15.7784,
+      -31.5,
+      -19.8
+    ],
+    [
+      15.4603,
+      "snow die",
+      450848,
+      0.033,
+      15.4098,
+      16.2112,
+      -24.9,
+      -15.7
+    ],
+    [
+      15.633,
+      "cold inscription",
+      177217,
+      2.433,
+      14.8827,
+      16.495,
+      -29.7,
+      -6.2
+    ],
+    [
+      15.9831,
+      "grains fall out",
+      730045,
+      0.52,
+      15.573,
+      16.9789,
+      -32.7,
+      -19.2
+    ],
+    [
+      16.2857,
+      "Thunder by Arulo, source beat 136",
+      318,
+      85.894,
+      16.238,
+      18.869,
+      -12.499172162451103,
+      -4.30092426624791
+    ],
+    [
+      17.13,
+      "lift in the wind",
+      454213,
+      61.1879,
+      16.6595,
+      17.4385,
+      -26.0,
+      -14.5
+    ],
+    [
+      17.1733,
+      "reflection on price",
+      466716,
+      1.587,
+      17.0897,
+      17.9178,
+      -39.8,
+      -25.0
+    ],
+    [
+      18.8486,
+      "resonance of the alloy",
+      466716,
+      1.586,
+      18.7967,
+      21.9669,
+      -33.1,
+      -20.9
+    ],
+    [
+      18.9887,
+      "lift in the wind",
+      454213,
+      64.96109,
+      18.6455,
+      19.4785,
+      -24.5,
+      -13.1
+    ],
+    [
+      20.5667,
+      "rubber springs",
+      445781,
+      1.65,
+      20.531,
+      20.864,
+      -22.6,
+      -4.4
+    ],
+    [
+      20.58,
+      "low contact",
+      669719,
+      0.674,
+      20.5132,
+      21.1769,
+      -16.0,
+      -5.6
+    ],
+    [
+      20.5808,
+      "snow puff 1",
+      451964,
+      4.15,
+      20.4624,
+      20.9844,
+      -18.9,
+      -5.4
+    ],
+    [
+      20.6224,
+      "short rim ring",
+      730974,
+      0.308,
+      20.5136,
+      21.4192,
+      -27.4,
+      -4.8
+    ],
+    [
+      20.7342,
+      "powder fizz",
+      451981,
+      14.29,
+      20.6161,
+      21.104,
+      -24.3,
+      -6.4
+    ],
+    [
+      21.2,
+      "rubber springs",
+      445781,
+      4.44,
+      21.1691,
+      21.4575,
+      -16.0,
+      -5.4
+    ],
+    [
+      21.2056,
+      "low contact",
+      669719,
+      3.191,
+      21.1292,
+      21.8884,
+      -18.0,
+      -8.7
+    ],
+    [
+      21.2261,
+      "snow puff 2",
+      451981,
+      1.934,
+      21.1893,
+      21.7639,
+      -25.8,
+      -4.6
+    ],
+    [
+      21.3436,
+      "rubber springs",
+      445781,
+      5.382,
+      21.3144,
+      21.5869,
+      -26.6,
+      -11.1
+    ],
+    [
+      21.8667,
+      "low contact",
+      669719,
+      4.559,
+      21.7837,
+      22.6083,
+      -14.8,
+      -4.7
+    ],
+    [
+      21.8667,
+      "rubber springs",
+      445781,
+      2.615,
+      21.8316,
+      22.1593,
+      -18.4,
+      -7.5
+    ],
+    [
+      21.8817,
+      "surface tick",
+      621138,
+      0.042,
+      21.853,
+      22.1504,
+      -25.6,
+      -5.1
+    ],
+    [
+      21.8842,
+      "snow puff 3",
+      384424,
+      0.121,
+      21.8016,
+      22.5281,
+      -20.7,
+      -4.6
+    ],
+    [
+      22.5,
+      "rubber springs",
+      445781,
+      6.35,
+      22.4614,
+      22.8221,
+      -18.0,
+      -2.2
+    ],
+    [
+      22.5047,
+      "snow puff 4",
+      450848,
+      0.013,
+      22.4901,
+      23.1208,
+      -21.0,
+      -9.7
+    ],
+    [
+      22.515,
+      "low contact",
+      669719,
+      5.862,
+      22.4067,
+      23.4837,
+      -14.6,
+      -5.9
+    ],
+    [
+      22.623,
+      "last spring",
+      445781,
+      4.435,
+      22.5899,
+      22.8175,
+      -24.3,
+      -14.4
+    ],
+    [
+      22.6534,
+      "final drift",
+      451981,
+      9.42,
+      22.2787,
+      23.5418,
+      -25.3,
+      -4.8
+    ],
+    [
+      22.7031,
+      "chips",
+      268862,
+      13.03,
+      22.6231,
+      23.1816,
+      -31.4,
+      -12.9
+    ],
+    [
+      23.1343,
+      "resonance of the alloy",
+      466716,
+      1.589,
+      23.0308,
+      28.2489,
+      -33.2,
+      -20.9
+    ],
+    [
+      23.1429,
+      "Thunder by Arulo, source beat 112",
+      318,
+      70.736,
+      23.073,
+      25.728,
+      -11.69263676836703,
+      -3.8737720179987525
+    ],
+    [
+      23.2886,
+      "lift in the wind",
+      454213,
+      73.6898,
+      22.6328,
+      23.823,
+      -27.8,
+      -17.2
+    ],
+    [
+      24.1543,
+      "snow settles",
+      451981,
+      11.461,
+      23.7743,
+      24.8027,
+      -25.5,
+      -10.4
+    ],
+    [
+      25.7143,
+      "Thunder by Arulo, source beat 124",
+      318,
+      78.315,
+      25.695,
+      27.523,
+      -13.248228102357391,
+      -4.032622497107626
+    ],
+    [
+      27.066,
+      "crest",
+      551497,
+      0.194,
+      26.917,
+      27.4093,
+      -25.2,
+      -13.5
+    ],
+    [
+      27.3707,
+      "lift in the wind",
+      454213,
+      81.97655,
+      26.8503,
+      28.0093,
+      -25.1,
+      -12.3
+    ],
+    [
+      27.3857,
+      "resonance of the alloy",
+      466716,
+      1.587,
+      27.284,
+      31.5039,
+      -29.6,
+      -17.6
+    ],
+    [
+      27.4136,
+      "chime",
+      466716,
+      1.583,
+      27.3355,
+      28.9667,
+      -28.8,
+      -13.6
+    ],
+    [
+      27.4286,
+      "Thunder by Arulo, source beat 144",
+      318,
+      90.946,
+      27.357,
+      30.0,
+      -22.61497619681853,
+      -14.863796472431158
+    ],
+    [
+      27.5571,
+      "resonance of the alloy",
+      466716,
+      1.589,
+      27.5056,
+      30.1794,
+      -32.9,
+      -21.4
+    ],
+    [
+      27.5906,
+      "return to frost",
+      177217,
+      1.555,
+      27.4116,
+      29.3735,
+      -30.1,
+      -5.1
+    ],
+    [
+      29.865,
+      "lift in the wind",
+      454213,
+      87.03995,
+      29.2402,
+      30.1353,
+      -26.8,
+      -15.5
+    ]
+  ]
+}
